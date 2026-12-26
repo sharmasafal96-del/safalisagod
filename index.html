@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#06080d" />
+    <title>Safal Sharma (@safal_s18) — AI Learner &amp; Creator</title>
+    <meta
+      name="description"
+      content="Portfolio of Safal Sharma (@safal_s18) — AI Learner based in Kathmandu (from Nepalgunj). Exploring Computer Vision & Perception, open-source AI, and building through curiosity."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Safal Sharma (@safal_s18) — Portfolio" />
+    <meta
+      property="og:description"
+      content="AI Learner in the learning phase — I do create and work. Exploring Computer Vision, open-source AI, and hands-on credentials."
+    />
+    <meta property="og:url" content="https://sharmasafal96-del.github.io/safalisagod/" />
+    <meta property="og:image" content="https://sharmasafal96-del.github.io/safalisagod/assets/portrait.jpg" />
+
+    <!-- Fonts matching the cinematic dark/gold aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Safal Sharma",
+        "alternateName": ["@safal_s18", "safal_s18"],
+        "jobTitle": "AI Learner",
+        "email": "mailto:sharma.safal96@gmail.com",
+        "url": "https://sharmasafal96-del.github.io/safalisagod/",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Nepalgunj, Nepal"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kathmandu",
+          "addressCountry": "Nepal"
+        },
+        "sameAs": [
+          "https://github.com/sharmasafal96-del",
+          "https://www.instagram.com/safal_s18/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#act-studio" class="skip-link">Skip to main content</a>
+
+    <!-- Scroll-synced cinematic backdrop -->
+    <canvas id="cinema-canvas" aria-hidden="true"></canvas>
+    <div class="cinema-vignette" aria-hidden="true"></div>
+    <div class="cinema-grain" aria-hidden="true"></div>
+
+    <!-- Scroll progress hairline -->
+    <div class="scroll-track" aria-hidden="true">
+      <div id="scroll-progress-bar" class="scroll-bar"></div>
+    </div>
+
+    <!-- Minimal floating navigation -->
+    <header class="site-header" id="site-header">
+      <a href="#act-studio" class="brand" aria-label="Safal Sharma Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">SAFAL SHARMA</span>
+        <span class="brand-handle">@safal_s18</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#act-studio" class="nav-link active" data-section="act-studio">Studio</a>
+        <a href="#act-works" class="nav-link" data-section="act-works">Work</a>
+        <a href="#act-credentials" class="nav-link" data-section="act-credentials">Honors</a>
+        <a href="#section-contact" class="nav-link nav-cta" data-section="section-contact">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <a href="#act-studio" class="mobile-nav-link" data-section="act-studio">
+        <span class="mono-num">01</span> Studio
+      </a>
+      <a href="#act-works" class="mobile-nav-link" data-section="act-works">
+        <span class="mono-num">02</span> Work &amp; Index
+      </a>
+      <a href="#act-credentials" class="mobile-nav-link" data-section="act-credentials">
+        <span class="mono-num">03</span> Honors &amp; Skills
+      </a>
+      <a href="#section-contact" class="mobile-nav-link" data-section="section-contact">
+        <span class="mono-num">04</span> Contact
+      </a>
+    </div>
+
+    <!-- Floating Act HUD (Desktop) -->
+    <aside class="act-hud" aria-hidden="true">
+      <span class="act-hud-line"></span>
+      <span id="act-hud-label" class="act-hud-label">ACT I · STUDIO</span>
+      <span id="act-hud-pct" class="act-hud-pct">00%</span>
+    </aside>
+
+    <main id="main-content">
+      <!-- ==================== ACT I · STUDIO / HERO ==================== -->
+      <section id="act-studio" class="section hero-section" data-act="ACT I · STUDIO">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="kicker-row reveal">
+              <span class="status-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                AI Learner · Kathmandu, Nepal
+              </span>
+              <span class="kicker-sep">·</span>
+              <span class="kicker-mono">From Nepalgunj</span>
+            </div>
+
+            <h1 class="display-title hero-title reveal" style="--delay: 80ms">
+              Safal Sharma<br />
+              <span class="accent-gold">learning</span> by<br />
+              building.
+            </h1>
+
+            <p class="hero-lead reveal" style="--delay: 160ms">
+              I am in the learning phase — exploring <strong>Computer Vision &amp; Perception</strong>,
+              studying open-source AI systems, and turning curiosity into real work.
+              <em>I do create and work.</em>
+            </p>
+
+            <div class="hero-actions reveal" style="--delay: 240ms">
+              <a href="#act-works" class="btn btn-primary">
+                Explore Work &amp; Hub
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#section-contact" class="btn btn-ghost">Get in touch</a>
+            </div>
+
+            <div class="hero-meta reveal" style="--delay: 320ms">
+              <div class="meta-item">
+                <span class="meta-label">FOCUS</span>
+                <span class="meta-value">Computer Vision &amp; AI</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">ORIGIN</span>
+                <span class="meta-value">Nepalgunj → Kathmandu</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">LIVE SITE</span>
+                <span class="meta-value">sharmasafal96-del.github.io</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" style="--delay: 180ms">
+            <div class="portrait-frame" id="portrait-frame">
+              <span class="corner tl" aria-hidden="true"></span>
+              <span class="corner tr" aria-hidden="true"></span>
+              <span class="corner bl" aria-hidden="true"></span>
+              <span class="corner br" aria-hidden="true"></span>
+
+              <div class="portrait-inner">
+                <img
+                  src="assets/portrait.jpg"
+                  alt="Portrait of Safal Sharma in warm cafe lighting wearing a dark beanie and maroon jacket"
+                  class="portrait-img"
+                  loading="eager"
+                />
+                <div class="portrait-overlay" aria-hidden="true"></div>
+              </div>
+
+              <div class="portrait-caption">
+                <div>
+                  <p class="caption-title">SAFAL SHARMA</p>
+                  <p class="caption-sub">@safal_s18 · AI LEARNER</p>
+                </div>
+                <span class="caption-tag">27.71°N · 85.32°E</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Focus Pillars inside Act I -->
+        <div class="container pillars-wrap">
+          <div class="section-label-row reveal">
+            <span class="cinema-kicker">Act I · Focus Areas</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div id="pillars-grid" class="pillars-grid"></div>
+        </div>
+
+        <a href="#act-works" class="scroll-cue" aria-label="Scroll to Selected Work">
+          <span class="scroll-cue-text">SCROLL</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- ==================== ACT II · WORK & OPEN-SOURCE INDEX ==================== -->
+      <section id="act-works" class="section" data-act="ACT II · WORK">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="cinema-kicker">Act II · Selected Work &amp; Open-Source Index</p>
+            <h2 class="display-title section-title">
+              Curated <span class="accent-gold">systems</span> &amp; hubs
+            </h2>
+            <p class="section-subtitle">
+              Open-source AI ecosystems, directories, and active learning tracks powering my journey in
+              Computer Vision &amp; applied AI. Click any card to inspect the full dossier.
+            </p>
+          </div>
+
+          <div id="projects-grid" class="projects-grid"></div>
+
+          <!-- Compact Full Index Table -->
+          <div class="index-box reveal">
+            <div class="index-box-head">
+              <span class="cinema-kicker">The full index</span>
+              <span class="index-count" id="index-count"></span>
+            </div>
+            <div id="index-list" class="index-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACT III · HONORS, SEMINARS & CERTIFICATIONS ==================== -->
+      <section id="act-credentials" class="section" data-act="ACT III · HONORS">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="cinema-kicker">Act III · Credentials &amp; Recognition</p>
+            <h2 class="display-title section-title">
+              Honors &amp; <span class="accent-gold">milestones</span>
+            </h2>
+            <p class="section-subtitle">
+              Wins, community seminars, and free lab-verified AI credentials I am completing and building upon.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="tablist" aria-label="Filter honors by category">
+            <button type="button" class="filter-btn active" data-filter="All" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="Awards" role="tab" aria-selected="false">Awards</button>
+            <button type="button" class="filter-btn" data-filter="Certifications" role="tab" aria-selected="false">Certifications</button>
+            <button type="button" class="filter-btn" data-filter="Events" role="tab" aria-selected="false">Seminars</button>
+          </div>
+
+          <div id="honors-grid" class="honors-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== DIRECT CONTACT ==================== -->
+      <section id="section-contact" class="section contact-section" data-act="CONTACT">
+        <div class="container">
+          <div class="contact-card reveal">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+
+            <p class="cinema-kicker">Direct contact</p>
+            <h2 class="display-title contact-title">
+              Let’s learn &amp; build something <span class="accent-gold">unforgettable</span>
+            </h2>
+            <p class="contact-copy">
+              Always open to collaborating on AI projects, computer vision experiments, study groups,
+              or connecting with fellow builders from Nepal and beyond.
+            </p>
+
+            <div class="email-row">
+              <a href="mailto:sharma.safal96@gmail.com" class="email-link" id="email-link">
+                sharma.safal96@gmail.com
+              </a>
+              <button type="button" class="btn btn-copy" id="copy-email-btn">
+                <svg id="copy-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <svg id="check-icon" class="hidden" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span id="copy-label">Copy email</span>
+              </button>
+            </div>
+
+            <div id="socials-row" class="socials-row"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="footer-brand">Safal Sharma</span>
+          <span class="footer-sep">·</span>
+          <span class="footer-mono">sharmasafal96-del.github.io/safalisagod</span>
+        </div>
+        <div class="footer-center">
+          <span id="ktm-clock" class="footer-mono">KTM · --:--:-- NPT</span>
+        </div>
+        <div class="footer-right">
+          <span class="footer-mono">© <span id="year">2026</span> · Kathmandu / Nepalgunj</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== PROJECT DOSSIER MODAL ==================== -->
+    <div
+      class="modal-backdrop"
+      id="dossier-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dossier-title"
+      aria-hidden="true"
+    >
+      <div class="modal-panel" role="document">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dossier">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+
+        <div class="modal-top">
+          <span id="dossier-category" class="badge-gold"></span>
+          <span id="dossier-year" class="mono-muted"></span>
+        </div>
+
+        <h3 id="dossier-title" class="display-title modal-title"></h3>
+        <p id="dossier-subtitle" class="modal-subtitle"></p>
+
+        <div id="dossier-metric" class="dossier-metric"></div>
+
+        <p id="dossier-summary" class="modal-summary"></p>
+
+        <div class="dossier-notes-wrap">
+          <p class="cinema-kicker">Key Details &amp; Capabilities</p>
+          <ul id="dossier-notes" class="dossier-notes"></ul>
+        </div>
+
+        <div id="dossier-actions" class="modal-actions"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
